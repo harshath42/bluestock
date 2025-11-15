@@ -1,0 +1,2 @@
+# bluestock
+single stated
